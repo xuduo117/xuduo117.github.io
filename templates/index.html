@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.name }} | Astrophysics, University of Toronto</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="canonical" href="{{ site.url }}/">
+<meta property="og:title" content="{{ site.name }}">
+<meta property="og:description" content="{{ site.description }}">
+<meta property="og:image" content="{{ site.url }}/img/portrait.jpg">
+<meta property="og:url" content="{{ site.url }}/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23123c69'/><text x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='white'>DX</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <a class="home" href="#top">{{ site.name }}</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="intro">
+    <div>
+      <h1>{{ site.name }}</h1>
+      <p class="role">{{ site.role }}<br>{{ site.affiliation }}</p>
+      {% for p in site.bio %}
+      <p>{{ p | safe }}</p>
+      {% endfor %}
+      <ul class="links">
+        {% for l in site.links %}
+        <li><a href="{{ l.url }}">{{ l.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <img src="img/portrait.jpg" width="620" height="775" alt="Portrait of {{ site.name }}">
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <dl class="rows">
+      {% for n in news %}
+      <div><dt>{{ n.date }}</dt><dd>{{ n.text | safe }}</dd></div>
+      {% endfor %}
+    </dl>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    {% for h in site.highlights %}
+    <article class="highlight">
+      <div class="about">
+        <h3>{{ h.title }}</h3>
+        <p>{{ h.text }}</p>
+        <ul class="links">
+          <li class="status">{{ h.status }}</li>
+          {% for l in h.links %}
+          <li><a href="{{ l.url }}">{{ l.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <figure>
+        {% if h.viewer is defined %}
+        <div class="cloud" data-src="{{ h.viewer }}">
+          <div class="stage" tabindex="0" role="application" aria-label="3D view of the cloud. Use the arrow keys to rotate it and plus or minus to zoom.">
+            <canvas class="gl"></canvas><canvas class="lines"></canvas>
+            <p class="msg" role="status">Loading the 3D view</p>
+          </div>
+          <div class="controls">
+            <div role="group" aria-label="Density shown">
+              <button type="button" data-volume="sample" aria-pressed="true">One realization</button>
+              <button type="button" data-volume="mean" aria-pressed="false">Average</button>
+            </div>
+            <div role="group" aria-label="View">
+              <button type="button" data-view="sun">From the Sun</button>
+              <button type="button" data-view="side">From the side</button>
+              <button type="button" data-zoom="1.25" aria-label="Zoom in">+</button>
+              <button type="button" data-zoom="0.8" aria-label="Zoom out">−</button>
+            </div>
+            <div class="scale"><span class="lo"></span><i></i><span class="hi"></span></div>
+          </div>
+        </div>
+        {% elif h.compare is defined %}
+        <div class="compare">
+          <img class="after" src="img/{{ h.compare.fields[0].file }}-astrodsb.jpg" alt="{{ h.compare.fields[0].alt }}, {{ h.compare.after }} reconstruction">
+          <img class="before" src="img/{{ h.compare.fields[0].file }}-planck.jpg" alt="">
+          <span class="tag left">{{ h.compare.before }}</span>
+          <span class="tag right">{{ h.compare.after }}</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Percentage of the picture showing {{ h.compare.before }}">
+        </div>
+        <div class="controls fields" role="group" aria-label="Region of the sky">
+          {% for f in h.compare.fields %}
+          <button type="button" data-file="{{ f.file }}" data-alt="{{ f.alt }}, {{ h.compare.after }} reconstruction" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ f.name }}</button>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="panels" style="--n: {{ h.panels | length }}">
+          {% for p in h.panels %}
+          <div><img src="{{ p.image }}" alt="{{ h.alt }}: {{ p.label }}" loading="lazy"><span>{{ p.label }}</span></div>
+          {% endfor %}
+        </div>
+        {% endif %}
+        <figcaption>{{ h.caption }}</figcaption>
+      </figure>
+    </article>
+    {% endfor %}
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="filters" role="group" aria-label="Filter publications" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="first" aria-pressed="false">First author</button>
+      <button type="button" data-filter="ml" aria-pressed="false">Machine learning</button>
+      <span role="status" id="count"></span>
+    </div>
+    {% for year, pubs in years %}
+    <div class="year">
+      <h3>{{ year }}</h3>
+      <ul>
+        {% for p in pubs %}
+        <li data-tags="{{ 'first ' if p.first }}{{ 'ml' if p.get('ml') }}">
+          <p class="title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+          <p class="authors">{{ p.authors | bold_me }}</p>
+          <p class="venue">{{ p.venue }}
+            {%- if p.get('arxiv') %} <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}
+            {%- if p.get('code') %} <a href="{{ p.code }}">Code</a>{% endif %}
+            {%- if p.get('note') %} <em>{{ p.note }}</em>{% endif %}</p>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section id="background">
+    <h2>Background</h2>
+    {% for heading, items in [('Positions', site.positions), ('Education', site.education)] %}
+    <h3>{{ heading }}</h3>
+    <dl class="rows">
+      {% for i in items %}
+      <div><dt>{{ i.when }}</dt><dd>{{ i.what }}{% if i.where is defined %}<span>{{ i.where }}</span>{% endif %}</dd></div>
+      {% endfor %}
+    </dl>
+    {% endfor %}
+    <p>Talks, honors, advising and teaching are in the <a href="{{ site.links[0].url }}">full CV</a>.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>{{ site.email }}</p>
+    <address>{% for a in site.address %}{{ a }}{% if not loop.last %}<br>{% endif %}{% endfor %}</address>
+  </section>
+</main>
+<footer class="wrap">Updated {{ updated.strftime('%B %Y') }}</footer>
+
+<script>
+const box = document.querySelector('.filters'), buttons = box.querySelectorAll('button');
+const items = [...document.querySelectorAll('.year li')], count = document.getElementById('count');
+function show(f) {
+  items.forEach(li => li.hidden = f !== 'all' && !li.dataset.tags.split(' ').includes(f));
+  document.querySelectorAll('.year').forEach(y => y.hidden = !y.querySelector('li:not([hidden])'));
+  buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === f));
+  count.textContent = items.filter(li => !li.hidden).length + ' papers';
+}
+buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.filter)));
+box.hidden = false;
+show('all');
+document.querySelectorAll('.compare input').forEach(i =>
+  i.addEventListener('input', () => i.parentNode.style.setProperty('--v', i.value / 100)));
+document.querySelectorAll('.fields button').forEach(b => b.addEventListener('click', async () => {
+  const view = b.closest('figure').querySelector('.compare'), group = b.parentNode.querySelectorAll('button');
+  group.forEach(o => o.setAttribute('aria-pressed', o === b));
+  const next = ['astrodsb', 'planck'].map(k => { const im = new Image(); im.src = `img/${b.dataset.file}-${k}.jpg`; return im; });
+  await Promise.all(next.map(im => im.decode().catch(() => {})));
+  if (b.getAttribute('aria-pressed') !== 'true') return;
+  view.querySelector('.after').src = next[0].src; view.querySelector('.after').alt = b.dataset.alt;
+  view.querySelector('.before').src = next[1].src;
+}));
+</script>
+{% if site.highlights | selectattr('viewer', 'defined') | list %}
+<script src="cloud3d.js"></script>
+{% endif %}
+</body>
+</html>

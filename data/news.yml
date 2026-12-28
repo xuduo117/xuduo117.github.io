@@ -1,0 +1,9 @@
+# Newest first. HTML is allowed in 'text'.
+- date: "2026"
+  text: 'Astro-DSB, our super-resolution model for astronomical surveys, is accepted by ApJ. <a href="https://github.com/xuduo117/AstroDSB_SupRes">Code and maps</a>'
+- date: "2026"
+  text: 'Disk Wind Feedback V, on characterizing outflows with multimodal machine learning, is published in ApJ. <a href="https://doi.org/10.3847/1538-4357/ae50fa">Paper</a>'
+- date: "Sep 2025"
+  text: 'Our work on dynamic diffusion Schrödinger bridges is accepted at NeurIPS 2025. <a href="https://arxiv.org/abs/2506.08065">Paper</a>'
+- date: "Jun 2025"
+  text: 'Contributed talk at IAUS 397: UniversAI in Athens.'

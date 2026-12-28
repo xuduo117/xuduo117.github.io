@@ -1,0 +1,97 @@
+# Everything on the page except publications and news.
+name: Duo Xu
+url: https://xuduo117.github.io
+role: Schmidt AI in Science & CITA Postdoctoral Fellow
+affiliation: Canadian Institute for Theoretical Astrophysics, University of Toronto
+description: Duo Xu, astrophysicist at CITA, University of Toronto. Star formation, stellar feedback, turbulence and machine learning.
+
+# HTML is allowed here.
+bio:
+  - >-
+    I study star formation, stellar feedback and turbulence, with a special interest in
+    <a href="https://ai4astronomy.github.io/">machine learning</a>. I am a Schmidt AI in Science
+    Postdoctoral Fellow and a CITA Postdoctoral Fellow at the University of Toronto.
+  - >-
+    Before joining UofT, I received my PhD from the University of Texas at Austin, supervised by
+    Prof. Stella Offner, and was a VICO Origins Postdoctoral Fellow at the University of Virginia.
+
+links:
+  - {label: CV (PDF), url: files/duo-xu-cv.pdf}
+  - {label: ADS, url: "https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0001-6216-8931&sort=date+desc"}
+  - {label: ORCID, url: "https://orcid.org/0000-0001-6216-8931"}
+  - {label: GitHub, url: "https://github.com/xuduo117"}
+  - {label: AI4Astronomy, url: "https://ai4astronomy.github.io/"}
+
+email: "xuduo [at] cita [dot] utoronto [dot] ca"
+address:
+  - Canadian Institute for Theoretical Astrophysics
+  - University of Toronto
+  - 60 St. George Street, Room 1404D
+  - Toronto, ON M5S 3H8, Canada
+
+# Newest first. Each highlight takes one figure, with files in static/:
+#   compare: image pairs with a draggable divider; each field needs static/img/<file>-planck.jpg and <file>-astrodsb.jpg
+#   panels:  a row of images with labels
+#   viewer:  the rotatable 3D volume (static/cloud3d.js)
+# Highlights in data/unreleased.yml appear above these in local builds only. Git ignores that file.
+highlights:
+  - title: Sharpening the dust sky
+    text: >-
+      Planck mapped dust over the whole sky, but at about 5 arcminutes. Astro-DSB, a generative
+      model trained only on simulations, reconstructs finer structure from the Planck map alone.
+      Tested against the Atacama Cosmology Telescope, it sharpens the effective beam from
+      5.5 to 2.8 arcminutes.
+    status: Accepted by ApJ
+    compare:
+      before: Planck
+      after: Astro-DSB
+      fields:
+        - {name: Galactic plane, file: dust-m17, alt: Dust along the Galactic plane around the Omega Nebula}
+        - {name: Galactic Center, file: dust-center, alt: Dust around the center of the Milky Way}
+        - {name: ρ Ophiuchi, file: dust-oph, alt: Dust filaments in the Rho Ophiuchi star-forming cloud}
+    caption: >-
+      Drag to compare the Planck 217 GHz map with our reconstruction, on the same color scale.
+      The Galactic plane view is centered near the Omega Nebula (M17). Each view spans over 4 degrees.
+    links:
+      - {label: Code, url: "https://github.com/xuduo117/AstroDSB_SupRes"}
+      - {label: Full-sky maps and weights, url: "https://doi.org/10.5281/zenodo.24013545"}
+      - {label: "Method, NeurIPS 2025", url: "https://arxiv.org/abs/2506.08065"}
+  - title: Reading outflows from massive protostars
+    text: >-
+      Projection hides the true shape of an outflow. A multimodal network combines the CO image with
+      its spectrum to infer the protostar's mass, inclination and position angle, with uncertainties.
+      It is trained on synthetic ALMA observations of 3D simulations and applied to real ALMA data.
+    status: ApJ 2026
+    panels:
+      - {image: img/outflow-4.jpg, label: 4 M☉}
+      - {image: img/outflow-8.jpg, label: 8 M☉}
+      - {image: img/outflow-12.jpg, label: 12 M☉}
+      - {image: img/outflow-16.jpg, label: 16 M☉}
+    alt: Blueshifted and redshifted lobes of a simulated outflow
+    caption: Simulated CO outflows, blueshifted and redshifted, widening as the protostar gains mass.
+    links:
+      - {label: Paper, url: "https://doi.org/10.3847/1538-4357/ae50fa"}
+  - title: Measuring magnetic fields
+    text: >-
+      Magnetic fields help set how clouds collapse, but their strength is hard to measure. A diffusion
+      model predicts it from column density, dust polarization and gas motions, and does better than the
+      Davis–Chandrasekhar–Fermi methods. A separate study tests how well HI Zeeman observations recover the field.
+    status: ApJ 2025, ApJS 2026
+    panels:
+      - {image: img/bfield-column.jpg, label: Column density}
+      - {image: img/bfield-true.jpg, label: True field strength}
+      - {image: img/bfield-predicted.jpg, label: Predicted}
+    alt: Simulated molecular cloud
+    caption: A held-out simulated cloud. The prediction uses all three observables.
+    links:
+      - {label: "Diffusion model paper", url: "https://doi.org/10.3847/1538-4357/ada8a0"}
+      - {label: Code, url: "https://github.com/xuduo117/DDPM_Bmag"}
+      - {label: "Zeeman paper", url: "https://doi.org/10.3847/1538-4365/ae48f8"}
+
+positions:
+  - {when: "2024–", what: "Schmidt AI in Science & CITA Postdoctoral Fellow", where: "University of Toronto"}
+  - {when: "2021–2024", what: "Origins Postdoctoral Fellow", where: "University of Virginia"}
+education:
+  - {when: "2021", what: "PhD, advisor Prof. Stella Offner", where: "University of Texas at Austin"}
+  - {when: "2016", what: "MA in Astrophysics, advisor Prof. Di Li", where: "National Astronomical Observatories, CAS"}
+  - {when: "2014", what: "BS in Astronomy", where: "Nanjing University"}

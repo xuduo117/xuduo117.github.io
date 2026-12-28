@@ -1,0 +1,243 @@
+# One block per paper; the site sorts by year. Add new ones at the top, or run add_paper.py.
+# Required: year, title, authors, venue. Optional: doi, arxiv, code, note, ml (true = machine learning filter).
+
+- year: 2026
+  title: "Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys"
+  authors: "Xu, D., Guan, Y., Martin, P. G., Speagle, J. S., Zhu, Y."
+  venue: "ApJ, in press"
+  code: "https://github.com/xuduo117/AstroDSB_SupRes"
+  ml: true
+
+- year: 2026
+  title: "Disk Wind Feedback from High-mass Protostars. V. Application of Multimodal Machine Learning to Characterize Outflow Properties"
+  authors: "Xu, D., Stelea, I., Speagle, J., Zhang, Y., Tan, J."
+  venue: "ApJ, 1001, 120"
+  doi: "10.3847/1538-4357/ae50fa"
+  ml: true
+
+- year: 2026
+  title: "Assessing Zeeman Measurements of Magnetic Fields in Synthetic HI Observations"
+  authors: "Xu, D., Martin, P., Offner, S., Gutermuth, R., Grudić, M., Speagle, J."
+  venue: "ApJS, 283, 67"
+  doi: "10.3847/1538-4365/ae48f8"
+
+- year: 2026
+  title: "Filament Formation via Collision-induced Magnetic Reconnection: Kinematic Features"
+  authors: "Kong, S., Arroyo-Chávez, G., Ossenkopf-Okada, V., Arce, H., Klessen, R., Xu, D., Chen, S."
+  venue: "PASP, 138, 114301"
+  doi: "10.1088/1538-3873/aeb8f7"
+
+- year: 2026
+  title: "Equation versus AI: Predicting Density and Measuring Width of Molecular Clouds by Multiscale Decomposition"
+  authors: "Zhao, M., Li, G., Xu, D., Qiu, K."
+  venue: "ApJ, 997, 345"
+  doi: "10.3847/1538-4357/ae3377"
+  arxiv: "2508.01130"
+  ml: true
+
+- year: 2026
+  title: "CO depletion in infrared dark clouds"
+  authors: "Cosentino, G., Tan, J., Gainey, C., Law, C., Hsu, C., Xu, D., Lim, W., Jiménez-Serra, I., Barnes, A., Fontani, F., Henshaw, J., Caselli, P., Viti, S."
+  venue: "A&A, 705, A72"
+  doi: "10.1051/0004-6361/202557102"
+  arxiv: "2509.04864"
+
+- year: 2025
+  title: "Exploring Magnetic Fields in Molecular Clouds through Denoising Diffusion Probabilistic Models"
+  authors: "Xu, D., Karcheski, J., Law, C., Zhu, Y., Hsu, C., Tan, J."
+  venue: "ApJ, 980, 52"
+  doi: "10.3847/1538-4357/ada8a0"
+  arxiv: "2410.07032"
+  code: "https://github.com/xuduo117/DDPM_Bmag"
+  ml: true
+
+- year: 2025
+  title: "Dynamic Diffusion Schrödinger Bridge in Astrophysical Observational Inversions"
+  authors: "Zhu, Y., Xu, D., Deng, Z., Tan, J., Russakovsky, O."
+  venue: "NeurIPS 2025"
+  arxiv: "2506.08065"
+  ml: true
+
+- year: 2025
+  title: "A Brief Review of Unsupervised Machine Learning Algorithms in Astronomy: Dimensionality Reduction and Clustering"
+  authors: "Kuo, C., Xu, D., Friesen, R."
+  venue: "Universe, 11, 412"
+  doi: "10.3390/universe11120412"
+  note: "Led by a supervised undergraduate"
+  ml: true
+
+- year: 2025
+  title: "AI4Astro: Exploring Star Formation and Interstellar Medium through Artificial Intelligence"
+  authors: "Xu, D."
+  venue: "Proceedings of the IAU, 21, 110"
+  doi: "10.1017/S1743921325105012"
+  note: "Conference proceedings, not peer-reviewed"
+  ml: true
+
+- year: 2025
+  title: "First Search for Pulsed CH Maser Emission Stimulated by a Pulsar"
+  authors: "Liu, M., Li, D., Dawson, J., Weisberg, J., Hobbs, G., Tang, N., Luo, G., Xu, D., Quan, D."
+  venue: "RAA, 25, 025007"
+  doi: "10.1088/1674-4527/ada515"
+  arxiv: "2501.01074"
+
+- year: 2024
+  title: "Surveying Image Segmentation Approaches in Astronomy"
+  authors: "Xu, D., Zhu, Y."
+  venue: "Astronomy and Computing, 100838"
+  doi: "10.1016/j.ascom.2024.100838"
+  arxiv: "2405.14238"
+  note: "Invited review"
+  ml: true
+
+- year: 2024
+  title: "Disk Wind Feedback from High-mass Protostars. III. Synthetic CO Line Emission"
+  authors: "Xu, D., Tan, J., Staff, J., Ramsey, J., Zhang, Y., Tanaka, K."
+  venue: "ApJ, 966, 117"
+  doi: "10.3847/1538-4357/ad3211"
+  arxiv: "2309.03868"
+
+- year: 2024
+  title: "Polarized Light from Massive Protoclusters (POLIMAP). I. Dissecting the Role of Magnetic Fields in the Massive Infrared Dark Cloud G28.37+0.07"
+  authors: "Law, C., Tan, J., Skalidis, R., Morgan, L., Xu, D., Alves, F., Barnes, A., Butterfield, N., Caselli, P., Cosentino, G., Fontani, F., Henshaw, J., Jimenez-Serra, I., Lim, W."
+  venue: "ApJ, 967, 157"
+  doi: "10.3847/1538-4357/ad39e0"
+  arxiv: "2401.11560"
+
+- year: 2023
+  title: "Predicting the Radiation Field of Molecular Clouds Using Denoising Diffusion Probabilistic Models"
+  authors: "Xu, D., Offner, S., Gutermuth, R., Grudić, M., Guszejnov, D., Hopkins, P."
+  venue: "ApJ, 958, 97"
+  doi: "10.3847/1538-4357/acfedc"
+  arxiv: "2309.05811"
+  ml: true
+
+- year: 2023
+  title: "CMR Exploration. II. Filament Identification with Machine Learning"
+  authors: "Xu, D., Kong, S., Kaul, A., Arce, H., Ossenkopf-Okada, V."
+  venue: "ApJ, 955, 113"
+  doi: "10.3847/1538-4357/acefce"
+  arxiv: "2308.06641"
+  ml: true
+
+- year: 2023
+  title: "Denoising Diffusion Probabilistic Models to Predict the Density of Molecular Clouds"
+  authors: "Xu, D., Tan, J., Hsu, C., Zhu, Y."
+  venue: "ApJ, 950, 146"
+  doi: "10.3847/1538-4357/accae5"
+  arxiv: "2304.01670"
+  note: "Also at the ICLR 2023 Workshop on Physics for Machine Learning"
+  ml: true
+
+- year: 2023
+  title: "Application of Convolutional Neural Networks to Predict Magnetic Fields' Directions in Turbulent Clouds"
+  authors: "Xu, D., Law, C., Tan, J."
+  venue: "ApJ, 942, 95"
+  doi: "10.3847/1538-4357/aca66c"
+  arxiv: "2211.14266"
+  ml: true
+
+- year: 2023
+  title: "CMR Exploration. I. Filament Structure with Synthetic Observations"
+  authors: "Kong, S., Ossenkopf-Okada, V., Arce, H., Klessen, R., Xu, D."
+  venue: "ApJS, 265, 58"
+  doi: "10.3847/1538-4365/acbfb0"
+
+- year: 2023
+  title: "GMC Collisions As Triggers of Star Formation. IX. Chemical Evolution"
+  authors: "Hsu, C., Tan, J., Holdship, J., Xu, D., Viti, S., Wu, B., Gaches, B."
+  venue: "MNRAS, under review"
+  arxiv: "2308.11803"
+
+- year: 2022
+  title: "A Census of Outflow to Magnetic Field Orientations in Nearby Molecular Clouds"
+  authors: "Xu, D., Offner, S., Gutermuth, R., Tan, J."
+  venue: "ApJ, 941, 81"
+  doi: "10.3847/1538-4357/aca153"
+  arxiv: "2211.03781"
+
+- year: 2022
+  title: "A Census of Protostellar Outflows in Nearby Molecular Clouds"
+  authors: "Xu, D., Offner, S., Gutermuth, R., Kong, S., Arce, H."
+  venue: "ApJ, 926, 19"
+  doi: "10.3847/1538-4357/ac39a0"
+  ml: true
+
+- year: 2020
+  title: "Application of Convolutional Neural Networks to Identify Protostellar Outflows in CO Emission"
+  authors: "Xu, D., Offner, S., Gutermuth, R., Van Oort, C."
+  venue: "ApJ, 905, 172"
+  doi: "10.3847/1538-4357/abc7bf"
+  ml: true
+
+- year: 2020
+  title: "Application of Convolutional Neural Networks to Identify Stellar Feedback Bubbles in CO Emission"
+  authors: "Xu, D., Offner, S., Gutermuth, R., Van Oort, C."
+  venue: "ApJ, 890, 64"
+  doi: "10.3847/1538-4357/ab6607"
+  arxiv: "2001.04506"
+  ml: true
+
+- year: 2020
+  title: "PoreFlow-Net: A 3D convolutional neural network to predict fluid flow through porous media"
+  authors: "Santos, J., Xu, D., Jo, H., Landry, C., Prodanović, M., Pyrcz, M."
+  venue: "Advances in Water Resources, 138, 103539"
+  doi: "10.1016/j.advwatres.2020.103539"
+  ml: true
+
+- year: 2019
+  title: "CASI: A Convolutional Neural Network Approach for Shell Identification"
+  authors: "Van Oort, C., Xu, D., Offner, S., Gutermuth, R."
+  venue: "ApJ, 880, 83"
+  doi: "10.3847/1538-4357/ab275e"
+  ml: true
+
+- year: 2019
+  title: "Numerical Simulation and Completeness Survey of Bubbles in the Taurus and Perseus Molecular Clouds"
+  authors: "Liu, M., Li, D., Krčo, M., Ho, L., Xu, D., Li, H."
+  venue: "ApJ, 885, 124"
+  doi: "10.3847/1538-4357/ab4880"
+
+- year: 2019
+  title: "The Milky Way Project second data release: bubbles and bow shocks"
+  authors: "Jayasinghe, T., Dixon, D., Povich, M., Binder, B., Velasco, J., Lepore, D., Xu, D., Offner, S., Kobulnicky, H., Anderson, L., Kendrew, S., Simpson, R."
+  venue: "MNRAS, 488, 1141"
+  doi: "10.1093/mnras/stz1738"
+
+- year: 2018
+  title: "Where is OH and Does It Trace the Dark Molecular Gas (DMG)?"
+  authors: "Li, D., Tang, N., Nguyen, H., Dawson, J., Heiles, C., Xu, D., Pan, Z., Goldsmith, P., Gibson, S., Murray, C., Robishaw, T., McClure-Griffiths, N., Dickey, J., Pineda, J., Stanimirovic, S., Bronfman, L., Troland, T., the PRIMO collaboration"
+  venue: "ApJS, 235, 1"
+  doi: "10.3847/1538-4365/aaa762"
+
+- year: 2017
+  title: "Assessing the Performance of a Machine Learning Algorithm in Identifying Bubbles in Dust Emission"
+  authors: "Xu, D., Offner, S."
+  venue: "ApJ, 851, 149"
+  doi: "10.3847/1538-4357/aa9a42"
+  ml: true
+
+- year: 2016
+  title: "CH as a Molecular Gas Tracer and C-shock Tracer Across a Molecular Cloud Boundary in Taurus"
+  authors: "Xu, D., Li, D."
+  venue: "ApJ, 833, 90"
+  doi: "10.3847/1538-4357/833/1/90"
+
+- year: 2016
+  title: "Evolution of OH and CO-Dark Molecular Gas Fraction across a Molecular Cloud Boundary in Taurus"
+  authors: "Xu, D., Li, D., Yue, N., Goldsmith, P."
+  venue: "ApJ, 819, 22"
+  doi: "10.3847/0004-637X/819/1/22"
+
+- year: 2015
+  title: "Outflows and Bubbles in Taurus: Star-formation Feedback Sufficient to Maintain Turbulence"
+  authors: "Li, H., Li, D., Qian, L., Xu, D., Goldsmith, P., Noriega-Crespo, A., Wu, Y., Song, Y., Nan, R."
+  venue: "ApJS, 219, 20"
+  doi: "10.1088/0067-0049/219/2/20"
+
+- year: 2015
+  title: "Quantifying Dark Gas"
+  authors: "Li, D., Xu, D., Heiles, C., Pan, Z., Tang, N."
+  venue: "Publications of the Korean Astronomical Society, 30, 75"
+  doi: "10.5303/PKAS.2015.30.2.075"
+

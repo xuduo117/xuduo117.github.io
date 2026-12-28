@@ -1,0 +1,10 @@
+_site/
+__pycache__/
+.DS_Store
+
+# Unpublished work, local preview only
+data/unreleased.yml
+static/unreleased/
+
+# CV source (holds private comments); only the PDF is published
+cv/
